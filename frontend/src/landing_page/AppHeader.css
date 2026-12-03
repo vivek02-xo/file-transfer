@@ -1,0 +1,153 @@
+
+.app-header {
+  width: 100%;
+  min-height: 76px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+
+  background: rgba(5, 11, 20, 0.88);
+  border-bottom: 1px solid var(--border);
+
+  position: relative;
+  z-index: 10;
+}
+
+/* Brand */
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  width: 43px;
+  height: 43px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: linear-gradient(
+    135deg,
+    var(--accent-primary),
+    var(--accent-secondary)
+  );
+
+  color: #04111C;
+  border-radius: 12px;
+
+  font-size: 29px;
+  font-weight: 800;
+
+  box-shadow: var(--glow-cyan);
+}
+
+.brand-name {
+  color: var(--text-primary);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.6px;
+}
+
+/* Navigation */
+
+.header-navigation {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+}
+
+.header-navigation a {
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.header-navigation a:hover {
+  color: var(--accent-primary);
+}
+
+/* Server status */
+
+.header-actions {
+  display: flex;
+  align-items: center;
+}
+
+.server-indicator {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 10px 16px;
+
+  border: 1px solid var(--border);
+  border-radius: 30px;
+
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.server-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.is-online {
+  color: var(--success);
+  border-color: rgba(32, 217, 154, 0.2);
+  background: rgba(32, 217, 154, 0.06);
+}
+
+.is-online .server-dot {
+  background: var(--success);
+  box-shadow: 0 0 10px var(--success);
+}
+
+.is-offline {
+  color: var(--warning);
+}
+
+.is-offline .server-dot {
+  background: var(--warning);
+}
+
+/* Responsive */
+
+@media (max-width: 760px) {
+  .app-header {
+    min-height: 68px;
+    padding: 0 20px;
+  }
+
+  .header-navigation {
+    display: none;
+  }
+
+  .brand-name {
+    font-size: 17px;
+  }
+
+  .server-indicator {
+    padding: 8px 11px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 380px) {
+  .brand-logo {
+    width: 36px;
+    height: 36px;
+  }
+
+  .brand-name {
+    font-size: 15px;
+  }
+}
