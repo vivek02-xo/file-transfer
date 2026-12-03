@@ -11,7 +11,7 @@ const AppHeader = ({ serverConnected }) => {
       </a>
 
       <nav className="header-navigation">
-        <a href="#how-it-works">How it works</a>
+        <a href="/how-it-works">How it works</a>
         <a href="#devices">Devices</a>
         <a href="/about">About</a>
       </nav>
